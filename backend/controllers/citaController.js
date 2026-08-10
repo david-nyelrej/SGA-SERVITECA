@@ -1,6 +1,9 @@
 const Cita = require('../models/Cita');
 
-// Registrar cita
+
+// ==========================================
+// REGISTRAR CITA
+// ==========================================
 
 exports.crearCita = async (req, res) => {
 
@@ -32,7 +35,10 @@ exports.crearCita = async (req, res) => {
 
 };
 
-// Obtener todas las citas
+
+// ==========================================
+// OBTENER TODAS LAS CITAS
+// ==========================================
 
 exports.obtenerCitas = async (req, res) => {
 
@@ -49,6 +55,43 @@ exports.obtenerCitas = async (req, res) => {
         res.status(500).json({
 
             mensaje: "Error al obtener las citas"
+
+        });
+
+    }
+
+};
+
+
+// ==========================================
+// OBTENER UNA CITA POR ID
+// ==========================================
+
+exports.obtenerCitaPorId = async (req, res) => {
+
+    try {
+
+        const cita = await Cita.findById(req.params.id);
+
+        if (!cita) {
+
+            return res.status(404).json({
+
+                mensaje: "Cita no encontrada"
+
+            });
+
+        }
+
+        res.json(cita);
+
+    } catch (error) {
+
+        console.error(error);
+
+        res.status(500).json({
+
+            mensaje: "Error al obtener la cita"
 
         });
 

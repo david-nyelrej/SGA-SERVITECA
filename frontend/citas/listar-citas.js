@@ -230,7 +230,7 @@ function editarCita(id) {
 
 function verCita(id) {
 
-    alert('ID de la cita: ' + id);
+    window.location.href = `ver-cita.html?id=${id}`;
 
 }
 

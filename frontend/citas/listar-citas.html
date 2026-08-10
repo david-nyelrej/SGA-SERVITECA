@@ -57,7 +57,7 @@
         <p class="text-center text-secondary">
 
             Total de citas registradas:
-            <strong>1</strong>
+            <strong id="totalCitas">0</strong>
 
         </p>
 
@@ -141,9 +141,9 @@
 
         </div>
 
-        <!-- =========================
-             TABLA
-        ========================== -->
+<!-- =========================
+TABLA
+========================== -->
 
         <div class="card-form">
 
@@ -173,62 +173,10 @@
 
                     </thead>
 
-                    <tbody>
+<tbody id="tablaCitas">
 
-                        <tr>
-
-                            <td>25/07/2026</td>
-
-                            <td>08:00</td>
-
-                            <td>David Garcia</td>
-
-                            <td>ABC123</td>
-
-                            <td>Cambio de Aceite</td>
-
-                            <td>
-
-                                <span class="badge bg-warning text-dark">
-
-                                    Programada
-
-                                </span>
-
-                            </td>
-
-                            <td>
-
-                                <button
-                                    class="btn btn-warning btn-sm"
-                                    title="Editar">
-
-                                    <i class="bi bi-pencil-square"></i>
-
-                                </button>
-
-                                <button
-                                    class="btn btn-info btn-sm"
-                                    title="Ver">
-
-                                    <i class="bi bi-eye-fill"></i>
-
-                                </button>
-
-                                <button
-                                    class="btn btn-danger btn-sm"
-                                    title="Cancelar">
-
-                                    <i class="bi bi-x-circle-fill"></i>
-
-                                </button>
-
-                            </td>
-
-                        </tr>
-
-                    </tbody>
-
+</tbody>
+ 
                 </table>
 
             </div>
@@ -236,6 +184,8 @@
         </div>
 
     </div>
+    
+    <script src="listar-citas.js"></script>
 
 </body>
 

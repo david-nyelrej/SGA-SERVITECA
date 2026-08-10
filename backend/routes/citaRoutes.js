@@ -5,14 +5,16 @@ const router = express.Router();
 const citaController = require('../controllers/citaController');
 
 
-// Registrar una cita
-
+// Registrar cita
 router.post('/', citaController.crearCita);
 
-// Obtener todas las citas
 
+// Obtener todas las citas
 router.get('/', citaController.obtenerCitas);
 
-// Exportar las rutas
+
+// Obtener una cita por ID
+router.get('/:id', citaController.obtenerCitaPorId);
+
 
 module.exports = router;
