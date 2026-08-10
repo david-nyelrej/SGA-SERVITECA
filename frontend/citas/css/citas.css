@@ -1,0 +1,299 @@
+body{
+
+    margin:0;
+    padding:0;
+
+    background:#eef2f7;
+
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+.container{
+
+    max-width:1000px;
+
+    margin:90px auto;
+
+    padding:0 20px;
+
+}
+
+.titulo{
+
+    color:#0d6efd;
+
+    text-align:center;
+
+    font-size:42px;
+
+    font-weight:700;
+
+    margin-bottom:5px;
+
+}
+
+.subtitulo{
+
+    text-align:center;
+
+    color:#6c757d;
+
+    margin-bottom:40px;
+
+}
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:30px;
+
+}
+
+.card{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:30px;
+
+    text-align:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.icono{
+
+    font-size:60px;
+
+    margin-bottom:20px;
+
+}
+
+.boton{
+
+    display:block;
+
+    margin-top:20px;
+
+    padding:12px;
+
+    background:#0d6efd;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:8px;
+
+    font-weight:bold;
+
+}
+
+.boton:hover{
+
+    background:#084298;
+
+}
+
+.salir{
+
+    background:#dc3545;
+
+}
+
+.salir:hover{
+
+    background:#bb2d3b;
+
+}
+
+.barra-superior{
+
+    position: fixed;
+
+    top: 20px;
+
+    left: 20px;
+
+    z-index: 1000;
+
+}
+
+.btn-volver{
+
+    width:50px;
+
+    height:50px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    background:#ffffff;
+
+    color:#0d6efd;
+
+    text-decoration:none;
+
+    font-size:28px;
+
+    font-weight:bold;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+    transition:all .3s ease;
+
+}
+
+.btn-volver:hover{
+
+    background:#0d6efd;
+
+    color:white;
+
+    transform:scale(1.1);
+
+}
+
+.card-form{
+
+    background:#fff;
+
+    padding:40px;
+
+    border-radius:18px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+}
+
+.titulo-seccion{
+
+    color:#0d6efd;
+
+    font-size:28px;
+
+    font-weight:600;
+
+    margin-bottom:35px;
+
+    padding-bottom:15px;
+
+    border-bottom:2px solid #e9ecef;
+
+}
+
+.form-control{
+
+    height:50px;
+
+    border-radius:12px;
+
+    border:1px solid #d9dfe7;
+
+    font-size:16px;
+
+}
+
+.form-control:focus{
+
+    border-color:#0d6efd;
+
+    box-shadow:0 0 10px rgba(13,110,253,.20);
+
+}
+
+.form-select{
+    height:45px;
+    border-radius:10px;
+}
+
+.form-label{
+
+    font-weight:bold;
+
+}
+
+textarea.form-control{
+
+    min-height:140px;
+
+    resize:vertical;
+
+}
+
+/* ===========================
+   TABLA DE CITAS
+=========================== */
+
+.table th{
+
+    text-align:center;
+
+    vertical-align:middle;
+
+}
+
+.table td{
+
+    text-align:center;
+
+    vertical-align:middle;
+
+}
+
+.table{
+
+    margin-bottom:0;
+
+}
+
+/* ===========================
+   BOTONES TABLA
+=========================== */
+
+.btn-sm{
+
+    margin:2px;
+
+}
+
+/* ===========================
+   CONTADOR
+=========================== */
+
+.text-secondary{
+
+    font-size:16px;
+
+    margin-bottom:25px;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+.table-responsive{
+
+    overflow-x:auto;
+
+}
